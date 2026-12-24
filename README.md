@@ -2,7 +2,7 @@
 
 Windows 上的**空格键连发**小工具：单文件 C#（WinForms，全自绘 UI），一个 `.cs` 直接 `csc` 编译出 exe，不装运行时、不写注册表、不带安装包。
 
-当前版本 **V1.0.37**（横版小窗）。
+当前版本 **V1.0.37**（横版小窗）。不想自己编译，直接到 [Releases](https://github.com/deskdev-91/keyboard-simulator/releases/latest) 下现成的 exe。
 
 ## 能做什么
 
